@@ -1,0 +1,50 @@
+name: "✨ Özellik İsteği / Feature Request"
+description: "Yeni bir özellik veya iyileştirme önerin / Suggest a new feature or enhancement"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Sansürsüz Lokal AI Stüdyosu - DD:YZ** için yeni bir fikir paylaştığınız için teşekkürler!  
+        Thank you for suggesting an improvement for **Uncensored Local AI Studio - DD:YZ**!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "İhtiyaç veya Problem / Problem Statement"
+      description: "Bu özellik hangi sorunu çözüyor veya hangi kullanım senaryosunu kolaylaştırıyor? / What problem or use case does this address?"
+      placeholder: "Örn: Birden fazla LoRA dosyasını aynı anda ağırlık ayarıyla seçebilmek istiyorum..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Önerilen Çözüm / Proposed Solution"
+      description: "Bu özelliğin nasıl çalışmasını hayal ediyorsunuz? / How would you like this feature to work?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "İlgili Alan / Area"
+      options:
+        - "Görsel Üretimi / Image Generation (Stable Diffusion)"
+        - "LLM Sohbet / LLM Chat (llama.cpp)"
+        - "Ses / Audio (Whisper STT / Kokoro TTS)"
+        - "Web Arayüzü ve UX / Frontend UI & UX"
+        - "Donanım Hızlandırma / Hardware Acceleration"
+        - "Kurulum ve Taşınabilirlik / Setup & Portability"
+        - "Diğer / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatifler veya Ek Bağlam (Opsiyonel) / Alternatives or Additional Context (Optional)"
+      description: "Benzer araçlardaki örnekler, ekran görüntüleri veya çevrimdışı/taşınabilirlik notları. / Any references, mockups, or offline/portability notes."
+    validations:
+      required: false

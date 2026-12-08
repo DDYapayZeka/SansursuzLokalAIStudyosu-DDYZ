@@ -1,0 +1,96 @@
+name: "🐛 Hata Bildirimi / Bug Report"
+description: "Bir hatayı veya beklenmeyen davranışı bildirin / Report a bug or unexpected behavior"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hata bildirdiğiniz için teşekkürler! Lütfen aşağıdaki alanları mümkün olduğunca eksiksiz doldurun.  
+        Thank you for reporting a bug! Please fill in the details below so we can reproduce and fix it quickly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Hata Açıklaması / Bug Description"
+      description: "Ne oldu ve ne olmasını bekliyordunuz? / What happened, and what did you expect to happen?"
+      placeholder: "Örn: Görsel üretimine tıkladığımda model yüklenirken hata veriyor..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: "İlgili Modül / Affected Module"
+      options:
+        - "Görsel Üretimi / Image Generation (Stable Diffusion)"
+        - "LLM Sohbet / LLM Chat (llama.cpp)"
+        - "Sesten Metne / Speech-to-Text (Whisper)"
+        - "Metinden Sese / Text-to-Speech (Kokoro TTS)"
+        - "Kurulum ve Başlatıcı / Setup & Launcher (windows.bat / linux.sh / mac.sh)"
+        - "Web Arayüzü / Frontend UI"
+        - "Model İndirme ve Yönetim / Model Management"
+        - "Diğer / Other"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: "İşletim Sistemi / Operating System"
+      options:
+        - "Windows 11"
+        - "Windows 10"
+        - "Linux (Ubuntu / Debian / Mint)"
+        - "Linux (Fedora / Arch / Diğer)"
+        - "macOS (Apple Silicon M1-M4)"
+        - "macOS (Intel)"
+    validations:
+      required: true
+
+  - type: input
+    id: hardware
+    attributes:
+      label: "Donanım ve Hızlandırma / Hardware & Backend"
+      description: "GPU, VRAM, RAM ve kullanılan arka uç (CUDA, Vulkan, DirectML, Metal, OpenVINO, CPU)."
+      placeholder: "Örn: RTX 4060 8GB (CUDA), 32GB RAM"
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: "Kullanılan Model (Varsa) / Model Used (Optional)"
+      placeholder: "Örn: flux1-dev-Q4_K_S.gguf, Qwen2.5-7B-Instruct..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: "Yeniden Oluşturma Adımları / Steps to Reproduce"
+      placeholder: |
+        1. `windows.bat` dosyasını çalıştırdım
+        2. '...' sekmesine gittim
+        3. '...' butonuna bastım ve şu hata çıktı
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Terminal / Konsol Hata Çıktısı / Logs & Error Output"
+      description: "Terminaldeki hata mesajını buraya yapıştırın (kişisel bilgileri gizleyin). / Paste relevant console logs here."
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Ön Kontrol / Pre-flight Checks"
+      options:
+        - label: "Mevcut Issue'ları aradım ve aynı hatanın daha önce açılmadığını doğruladım. / I searched existing issues to avoid duplicates."
+          required: true
+        - label: "En güncel sürümü kullandığımı (veya `scripts/reset` ile ortamı yenilemeyi denediğimi) onaylıyorum. / I am on the latest version (or tried resetting the runtime)."
+          required: false

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📺 Kurulum ve Tanıtım Videoları / Setup & Tutorials (YouTube)"
+    url: https://www.youtube.com/@derinedaliyoruzyapayzeka
+    about: "Kurulum rehberleri, incelemeler ve duyurular için DD:YZ YouTube kanalımız. / Tutorials and updates on our YouTube channel."
+  - name: "🔒 Güvenlik Açığı Bildirimi / Report a Security Vulnerability"
+    url: https://github.com/DDYapayZeka/SansursuzLokalAIStudyosu-DDYZ/security/advisories/new
+    about: "Güvenlik açıklarını herkese açık Issue yerine gizli bildirim ile paylaşın. / Please report security issues privately."
