@@ -152,7 +152,7 @@ Uygulama, entegre motorlar tarafından doğrudan yüklenebilen tek dosyalık yer
 | :--- | :--- | :--- | :--- |
 | **Metin Sohbeti (LLM)** | `.gguf` (llama.cpp) | `app/llm-models/` | Qwen 2.5, Llama 3, Mistral, Gemma vb. GGUF formatındaki tüm açık dil modelleri. Görsel anlama (Vision) için uyumlu `mmproj` dosyası da eklenebilir. |
 | **Sesten Metne (STT)** | whisper.cpp `.bin` | `app/speech-models/` | GGML formatındaki Whisper modelleri (`base`, `small`, `medium` vb.). |
-| **Metinden Sese (TTS)** | Kokoro `.json` ve ağırlıklar | `app/tts-models/` | Entegre Kokoro çalışma ortamı ile doğal Türkçe ve çoklu dil desteği. |
+| **Metinden Sese (TTS)** | Kokoro `.json` ve ağırlıklar | `app/tts-models/` | Entegre Kokoro çalışma ortamı ile doğal İngilizce seslendirme. Türkçe ses yoktur. |
 
 ---
 
@@ -185,7 +185,7 @@ SansursuzLokalAIStudyosu-DDYZ/
 
 Bilgisayarınızda modern bir internet tarayıcısının (Chrome, Edge, Brave, Firefox vb.) kurulu olduğundan emin olun. İşletim sisteminize uygun adımları takip edin:
 
-### 🪟 Windows Kurulumu
+### <a id="windows-kurulumu"></a> 🪟 Windows Kurulumu
 
 1. **Başlatın:** `windows.bat` dosyasına çift tıklayın.
    > *İlk çalıştırmada betik, taşınabilir Node.js ortamını ve sisteminize uygun GPU/CPU motorlarını otomatik olarak indirecek ve yapılandıracaktır.*
@@ -194,7 +194,7 @@ Bilgisayarınızda modern bir internet tarayıcısının (Chrome, Edge, Brave, F
 
 ---
 
-### 🐧 Linux Kurulumu
+### <a id="linux-kurulumu"></a> 🐧 Linux Kurulumu
 
 #### 1. Standart Terminal Kurulumu ve Başlatma
 Ubuntu, Debian, Fedora, Arch, Linux Mint gibi dağıtımlarda terminalden kurulum yapmak için:
@@ -248,7 +248,7 @@ Projemiz **%100 bağımsız (self-contained)** mimaridedir; işletim sisteminize
 
 ---
 
-### 🍏 macOS Kurulumu
+### <a id="macos-kurulumu"></a> 🍏 macOS Kurulumu
 
 1. **Çalıştırma İzni Verin:** Terminali açın ve proje klasöründe betiğe yetki verin:
    ```bash
